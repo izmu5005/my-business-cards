@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои визитки</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #eeeeee;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        /* Контейнер визитки */
+        .card {
+            width: 100%;
+            perspective: 1000px;
+            cursor: pointer;
+        }
+
+        /* Вращение */
+        .card-inner {
+            width: 100%;
+            position: relative;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+        }
+
+        .card.active .card-inner {
+            transform: rotateY(180deg);
+        }
+
+        /* Передняя и задняя стороны */
+        .card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        /* Задняя сторона */
+        .card-back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            transform: rotateY(180deg);
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 10px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Коллекция визиток</h1>
+
+    <div class="gallery">
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images1.jpg" alt="Визитка 1">
+                <img src="back1.jpg" class="card-back" alt="Задняя сторона 1">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images2.jpg" alt="Визитка 2">
+                <img src="back2.jpg" class="card-back" alt="Задняя сторона 2">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images3.jpg" alt="Визитка 3">
+                <img src="back3.jpg" class="card-back" alt="Задняя сторона 3">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images4.jpg" alt="Визитка 4">
+                <img src="back4.jpg" class="card-back" alt="Задняя сторона 4">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images5.jpg" alt="Визитка 5">
+                <img src="back5.jpg" class="card-back" alt="Задняя сторона 5">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images6.jpg" alt="Визитка 6">
+                <img src="back6.jpg" class="card-back" alt="Задняя сторона 6">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images7.jpg" alt="Визитка 7">
+                <img src="back7.jpg" class="card-back" alt="Задняя сторона 7">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images8.jpg" alt="Визитка 8">
+                <img src="back8.jpg" class="card-back" alt="Задняя сторона 8">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images9.jpg" alt="Визитка 9">
+                <img src="back9.jpg" class="card-back" alt="Задняя сторона 9">
+            </div>
+        </div>
+
+        <div class="card" onclick="this.classList.toggle('active')">
+            <div class="card-inner">
+                <img src="images10.jpg" alt="Визитка 10">
+                <img src="back10.jpg" class="card-back" alt="Задняя сторона 10">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
